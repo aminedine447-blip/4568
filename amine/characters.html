@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>الشخصيات</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#312e81);
+    color:white;
+}
+
+/* الهيدر */
+header{
+    text-align:center;
+    padding:50px 20px 30px;
+    background:rgba(0,0,0,.25);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+header h1{
+    font-size:2.8rem;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#cbd5e1;
+}
+
+/* الحاوية */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 0;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* بطاقة شخصية */
+.card{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    backdrop-filter:blur(10px);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(99,102,241,.25);
+}
+
+/* صورة الشخصية */
+.avatar{
+    width:100px;
+    height:100px;
+    margin:auto;
+    border-radius:50%;
+    background:rgba(255,255,255,.1);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:2.5rem;
+    margin-bottom:15px;
+    border:1px solid rgba(255,255,255,.15);
+}
+
+/* اسم */
+.card h2{
+    margin-bottom:10px;
+    color:#a5b4fc;
+}
+
+/* نص */
+.card p{
+    line-height:2;
+    color:#e2e8f0;
+    font-size:0.95rem;
+}
+
+/* زر العودة */
+.back{
+    text-align:center;
+    margin:40px 0;
+}
+
+.back a{
+    display:inline-block;
+    text-decoration:none;
+    background:#6366f1;
+    color:white;
+    padding:12px 25px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.back a:hover{
+    background:#4f46e5;
+    transform:translateY(-3px);
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>👥 الشخصيات</h1>
+    <p>تعرف على أبطال عالم الرواية</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <div class="avatar">؟</div>
+        <h2>إيلارا</h2>
+        <p>
+            الشخصية الرئيسية. تعيش بين الواقع والخيال وتحمل سرًا مرتبطًا بالانشقاق.
+        </p>
+    </div>
+
+    <div class="card">
+        <div class="avatar">؟</div>
+        <h2>أوهان</h2>
+        <p>
+            شقيق إيلارا. يحاول كشف حقيقة البوابات بين العوالم مهما كان الثمن.
+        </p>
+    </div>
+
+    <div class="card">
+        <div class="avatar">؟</div>
+        <h2>زافورا</h2>
+        <p>
+            شخصية غامضة تمتلك معرفة بالعالمين، لكنها تخفي نوايا غير واضحة.
+        </p>
+    </div>
+
+    <div class="card">
+        <div class="avatar">؟</div>
+        <h2>داريوس</h2>
+        <p>
+            مرتبط بالأحداث من الخلف، ويملك دورًا مهمًا في انهيار الواقع.
+        </p>
+    </div>
+
+    <div class="card">
+        <div class="avatar">❓</div>
+        <h2>الشخصية الغامضة</h2>
+        <p>
+            تظهر بين الحلم والحقيقة، ولا أحد يعرف إن كانت حليفًا أم خطرًا.
+        </p>
+    </div>
+
+</div>
+
+<div class="back">
+    <a href="home page.html">🏠 العودة للرئيسية</a>
+</div>
+
+</body>
+</html>
